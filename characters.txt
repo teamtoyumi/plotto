@@ -1,0 +1,75 @@
+-- FORMAT_LINES:bodylist
+A,      male protagonist
+A-2,    male friend of A
+A-3,    male rival or enemy of A
+A-4,    male stranger
+A-5,    male criminal
+A-6,    male officer of the law
+A-7,    male inferior, employee
+A-8,    male utility symbol
+A-9,    male superior, employer, one in authority
+
+-- FORMAT_LINES:bodylist
+B,      female protagonist
+B-2,    female friend of B
+B-3,    female rival or enemy of B
+B-4,    female stranger
+B-5,    female criminal
+B-6,    female officer of the law
+B-7,    female inferior, employee
+B-8,    female utility symbol
+B-9,    female superior, employer. one in authority
+
+-- FORMAT_LINES:bodylist
+F-A,    father of A
+M-A,    mother of A
+BR-A,   brother of A
+SR-A,   sister of A
+SN-A,   son of A
+D-A,    daughter of A
+U-A,    uncle of A
+AU-A,   aunt of A
+CN-A,   male cousin of A
+NW-A,   nephew of A
+NC-A,   niece of A
+GF-A,   grandfather of A
+GM-A,   grandmother of A
+SF-A,   stepfather of A
+SM-A,   stepmother of A
+GCH-A,  grandchild of A
+
+-- FORMAT_LINES:bodylist
+F-B,    father of B
+M-B,    mother of B
+BR-B,   brother of B
+SR-B,   sister of B
+SN-B,   son of B
+D-B,    daughter of B
+U-B,    uncle of B
+AU-B,   aunt of B
+CN-B,   female cousin of B
+NW-B,   nephew of B
+NC-B,   niece of B
+GF-B,   grandfather of B
+GM-B,   grandmother of B
+SF-B,   stepfather of B
+SM-B,   stepmother of B
+GCH-B,  grandchild of B
+
+-- FORMAT_LINES:bodylist
+CH,     a child
+AX,     a mysterious male person, or one of unusual character
+BX,     a mysterious female person, or one of unusual character
+X,      an inanimate object, an object of mystery, an uncertain quantity
+
+-- FORMAT_BEGIN:bodytext
+Note: BR-A, BR-B, SR-A, SR-B, SN-A, SN-B, D-A, D-B, CN-A and
+CN-B may on occasion be merely BR, SR, SN, D, and CN.
+
+Where necessary to indicate a male friend of B, or a female friend of A,
+the symbols aB-2, bA-2 may be used. Likewise, bCN-A, female cousin
+of A; aCN-B, male cousin of B, bGCH-A, female grandchild of A, aCH.
+male child, etc.
+
+X added to any character gives to the character a suggestion of mystery.
+-- FORMAT_END

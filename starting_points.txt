@@ -1,0 +1,67 @@
+-- FORMAT:subtitle
+-- ID:index-b-clause-conflicts
+Index of Conflicts Grouped Under the “B” Clauses
+
+-- FORMAT_LINES:bodylist
+(1) Love and Courtship @{110}
+(2) Love and Courtship @{16}, @{119}, @{271}
+(3) Love and Courtship @{175}
+(4) Love and Courtship @{148}
+(5) Love and Courtship @{168}, @{313}
+(6) Love and Courtship @{331}
+(7) Love and Courtship @{333}
+(8) Love and Courtship @{117}
+(9) Love and Courtship @{116}
+(10) Love and Courtship @{105}; Married Life @{369}, @{386}, @{391}, @{399}, @{418}
+(11) Love and Courtship @{179}; Married Life @{545}; Revelation @{1462}
+(12) Love and Courtship @{337}; Married Life @{547}
+(13) Love and Courtship @{96}, @{244}; Married Life @{457}; Misfortune @{650}; Craftiness @{1247}; Mystery @{1373}
+(14) Married Life @{471}; Craftiness @{1260}; Misfortune @{660}
+(15) Love and Courtship @{12}, @{106}, @{265}, @{360}; Married Life @{496}; Helpfulness @{815}; Deliverance @{874}; Chance @{1051}
+(16) Helpfulness @{831}
+(17) Idealism @{934}
+(18) Misfortune @{674}
+(19) Misfortune @{685}
+(20) Love and Courtship @{24}, @{153}, @{196}, @{280}, @{365}; Married Life @{571}; Idealism @{956}; Necessity @{1026}; Chance @{1036}; Personal Limitations @{1122}; Transgression @{1295}; Misfortune @{695}; Mistaken Judgment @{793}; Deliverance @{887}; Obligation @{997}; Craftiness @{1285}; Mystery @{1438}; Revelation @{1460}
+(21) Love and Courtship @{40}, @{182}, @{205}, @{342}; Married Life @{369}; Misfortune @{595}; Mistaken Judgment @{747}; Helpfulness @{804}; Deliverance @{851}; Idealism @{897}; Obligation @{979}; Necessity @{1023}; Chance @{1034}; Personal Limitations @{1057}; Transgression @{1290}; Revenge @{1310}; Mystery @{1330}
+(22) Love and Courtship @{255}; Married Life @{484}; Mistaken Judgment @{768}
+(23) Love and Courtship @{21}, @{177}, @{328}, @{365}; Married Life @{538}; Mistaken Judgment @{786}
+(24) Mistaken Judgment @{794}
+(25) Love and Courtship @{122}; Helpfulness @{820}; Deliverance @{894}
+(26) Married Life @{558}; Helpfulness @{825}; Misfortune @{671}
+(27) Helpfulness @{824}
+(28) Love and Courtship @{125}; Helpfulness @{836}
+(29) Love and Courtship @{147}; Married Life @{537}; Misfortune @{667}; Personal Limitations @{1070}; Simulation @{1160}
+(30) Helpfulness @{845}
+(31) Idealism @{910}
+(32) Idealism @{917}
+(33) Idealism @{958}
+(34) Idealism @{949}
+(35) Love and Courtship @{292}; Idealism @{922}
+(36) Love and Courtship @{152}; Misfortune @{680}; Idealism @{963}
+(37) Married Life @{563}; Idealism @{965}; Personal Limitations @{1107}
+(38) Obligation @{987}
+(39) Love and Courtship @{123}, @{282}; Married Life @{508}; Obligation @{989}
+(40) Love and Courtship @{287}; Married Life @{517}; Obligation @{1011}
+(41) Love and Courtship @{19}, @{127}, @{294}; Married Life @{521}; Obligation @{1000}
+(42) Obligation @{1018}
+(43) Helpfulness @{835}; Personal Limitations @{1071}
+(44) Love and Courtship @{191}; Personal Limitations @{1101}
+(45) Personal Limitations @{1138}
+(46) Married Life @{567}; Revenge @{1312}
+(47) Simulation @{1165}
+(48) Simulation @{1167}
+(49) Simulation @{1173}
+(50) Love and Courtship @{1}, @{66}, @{185}, @{230}, @{347}; Married Life @{419}; Helpfulness @{813}; Deliverance @{863}; Idealism @{932}: Simulation @{1141}; Craftiness @{1209}; Mystery @{1365}
+(51) Craftiness @{1277}
+(52) Craftiness @{1275}
+(53) Helpfulness @{834}; Craftiness @{1280}
+(54) Mystery @{1379}
+(55) Mystery @{1385}
+(56) Mystery @{1394}
+(57) Love and Courtship @{174}; Married Life @{560}; Helpfulness @{833}; Mystery @{1399}; Revelation @{1460}
+(58) Mystery @{1414}
+(59) Mystery @{1418}
+(60) Mystery @{1429}
+(61) Mistaken Judgment @{802}; Revelation @{1447}
+(62) All Conflicts
