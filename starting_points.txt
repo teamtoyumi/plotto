@@ -1,6 +1,5 @@
--- FORMAT:subtitle
--- ID:index-b-clause-conflicts
-Index of Conflicts Grouped Under the “B” Clauses
+-- FORMAT:title
+Starting points for conflicts
 
 -- FORMAT_LINES:bodylist
 (1) Love and Courtship @{110}

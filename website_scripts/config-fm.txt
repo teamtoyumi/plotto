@@ -1,7 +1,7 @@
 ### Configuration file for A=female, B=male version of Plotto
 
-# Target output file.
-output_file=../plotto-fm.html
+# Output files mapping (input_file=output_file)
+output_files=../themes.txt=../site/themes-fm.html,../protagonists.txt=../site/protagonists-fm.html,../actions.txt=../site/actions-fm.html,../conclusions_by_character.txt=../site/conclusions_by_character-fm.html,../characters.txt=../site/characters-fm.html,../conflicts.txt=../site/conflicts-fm.html,../starting_points.txt=../site/starting_points-fm.html,../conclusions.txt=../site/conclusions-fm.html
 
 # List of js files to include, separated by ','s with no extra spaces.
 javascript=random.js

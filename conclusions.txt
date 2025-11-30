@@ -1,3 +1,8 @@
+-- FORMAT:title
+C Clause: Conclusions
+
+
+-- FORMAT_LINES:bodylist
 (1) Pays a grim penalty in an unfortunate undertaking,
 (2) Emerges happily from a serious entanglement.
 (3) Foils a guilty plotter and defeats a subtle plot.

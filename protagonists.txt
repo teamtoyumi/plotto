@@ -1,3 +1,6 @@
+-- FORMAT:title
+A Clause: Protagonists
+
 -- FORMAT_LINES:bodylist
 1. A Person in Love,
 2. A Married Person,

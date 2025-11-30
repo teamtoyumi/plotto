@@ -1,3 +1,9 @@
+-- FORMAT:title
+Conclusions by Character
+
+-- page 195
+
+-- FORMAT_BEGIN:bodytext
 
 A
 
@@ -10384,4 +10390,4 @@ B, F-B and A-3
 Love’s Rejection
 
 (2) B’s father, F-B, bankrupt, refuses to give B in marriage to wealthy A-3, a man
-she does not love, in discharge of his debts 269
+she does not love, in discharge of his debts 269-- FORMAT_END

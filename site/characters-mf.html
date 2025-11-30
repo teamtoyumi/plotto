@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Plotto</title>
+	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap.min.css" integrity="sha384-1q8mTJOASx8j1Au+a5WDVnPi2lkFfwwEAa8hDDdjZlpLegxhjVME1fgjWPGmkzs7" crossorigin="anonymous" />
+	<link rel="stylesheet" type="text/css" href="../css/plotto.css" />
+	<link href="https://fonts.googleapis.com/css?family=Old+Standard+TT:400,400italic,700" rel="stylesheet" type="text/css" />
+	<script src="../js/random.js" ></script>
+</head>
+<body>
+<nav class="navbar navbar-inverse navbar-static-top">
+	<div class="container">
+		<div class="navbar-header">
+			<button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar-collapse" aria-expanded="false">
+				<span class="sr-only">Toggle navigation</span>
+				<span class="icon-bar"></span>
+				<span class="icon-bar"></span>
+				<span class="icon-bar"></span>
+			</button>
+			<a class="navbar-brand" href="./conflicts-mf.html">Plotto</a>
+		</div>
+		<div class="collapse navbar-collapse" id="navbar-collapse">
+		<ul class="nav navbar-nav">
+			<li><a href="conflicts-mf.html">Conflicts</a></li>
+			<li><a href="protagonists-mf.html">Protagonists</a></li>
+			<li><a href="actions-mf.html">Actions</a></li>
+			<li><a href="starting_points-mf.html">Starting Points</a></li>
+			<li><a href="conclusions-mf.html">Conclusions</a></li>
+			<li><a href="conclusions_by_character-mf.html">Conclusions by Character</a></li>
+			<li><a href="characters-mf.html">Characters</a></li>
+		<li class="dropdown">
+			<a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">AB <span class="caret"></span></a>
+			<ul class="dropdown-menu">
+				<li><a href="conflicts-mf.html">A=male, B=female</a></li>
+				<li><a href="conflicts-fm.html">A=female, B=male</a></li>
+			</ul>
+		</li>
+		</ul>
+		</div>
+	</div>
+</nav>
+<div class="container">
+<div class="frontmatter">
+<div class="title">Character Symbols Overview</div>
+<div class="bodylist">A,      male protagonist</div>
+<div class="bodylist">A-2,    male friend of A</div>
+<div class="bodylist">A-3,    male rival or enemy of A</div>
+<div class="bodylist">A-4,    male stranger</div>
+<div class="bodylist">A-5,    male criminal</div>
+<div class="bodylist">A-6,    male officer of the law</div>
+<div class="bodylist">A-7,    male inferior, employee</div>
+<div class="bodylist">A-8,    male utility symbol</div>
+<div class="bodylist">A-9,    male superior, employer, one in authority</div>
+<div class="bodylist"></div>
+<div class="space">&nbsp;</div>
+<div class="bodylist">B,      female protagonist</div>
+<div class="bodylist">B-2,    female friend of B</div>
+<div class="bodylist">B-3,    female rival or enemy of B</div>
+<div class="bodylist">B-4,    female stranger</div>
+<div class="bodylist">B-5,    female criminal</div>
+<div class="bodylist">B-6,    female officer of the law</div>
+<div class="bodylist">B-7,    female inferior, employee</div>
+<div class="bodylist">B-8,    female utility symbol</div>
+<div class="bodylist">B-9,    female superior, employer. one in authority</div>
+<div class="bodylist"></div>
+<div class="space">&nbsp;</div>
+<div class="bodylist">F-A,    father of A</div>
+<div class="bodylist">M-A,    mother of A</div>
+<div class="bodylist">BR-A,   brother of A</div>
+<div class="bodylist">SR-A,   sister of A</div>
+<div class="bodylist">SN-A,   son of A</div>
+<div class="bodylist">D-A,    daughter of A</div>
+<div class="bodylist">U-A,    uncle of A</div>
+<div class="bodylist">AU-A,   aunt of A</div>
+<div class="bodylist">CN-A,   male cousin of A</div>
+<div class="bodylist">NW-A,   nephew of A</div>
+<div class="bodylist">NC-A,   niece of A</div>
+<div class="bodylist">GF-A,   grandfather of A</div>
+<div class="bodylist">GM-A,   grandmother of A</div>
+<div class="bodylist">SF-A,   stepfather of A</div>
+<div class="bodylist">SM-A,   stepmother of A</div>
+<div class="bodylist">GCH-A,  grandchild of A</div>
+<div class="bodylist"></div>
+<div class="space">&nbsp;</div>
+<div class="bodylist">F-B,    father of B</div>
+<div class="bodylist">M-B,    mother of B</div>
+<div class="bodylist">BR-B,   brother of B</div>
+<div class="bodylist">SR-B,   sister of B</div>
+<div class="bodylist">SN-B,   son of B</div>
+<div class="bodylist">D-B,    daughter of B</div>
+<div class="bodylist">U-B,    uncle of B</div>
+<div class="bodylist">AU-B,   aunt of B</div>
+<div class="bodylist">CN-B,   female cousin of B</div>
+<div class="bodylist">NW-B,   nephew of B</div>
+<div class="bodylist">NC-B,   niece of B</div>
+<div class="bodylist">GF-B,   grandfather of B</div>
+<div class="bodylist">GM-B,   grandmother of B</div>
+<div class="bodylist">SF-B,   stepfather of B</div>
+<div class="bodylist">SM-B,   stepmother of B</div>
+<div class="bodylist">GCH-B,  grandchild of B</div>
+<div class="bodylist"></div>
+<div class="space">&nbsp;</div>
+<div class="bodylist">CH,     a child</div>
+<div class="bodylist">AX,     a mysterious male person, or one of unusual character</div>
+<div class="bodylist">BX,     a mysterious female person, or one of unusual character</div>
+<div class="bodylist">X,      an inanimate object, an object of mystery, an uncertain quantity</div>
+<div class="bodylist"></div>
+<div class="bodytext">
+Note: BR-A, BR-B, SR-A, SR-B, SN-A, SN-B, D-A, D-B, CN-A and
+CN-B may on occasion be merely BR, SR, SN, D, and CN.
+</div>
+<div class="bodytext">
+Where necessary to indicate a male friend of B, or a female friend of A,
+the symbols aB-2, bA-2 may be used. Likewise, bCN-A, female cousin
+of A; aCN-B, male cousin of B, bGCH-A, female grandchild of A, aCH.
+male child, etc.
+</div>
+<div class="bodytext">
+X added to any character gives to the character a suggestion of mystery.
+</div>
+</div>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/js/bootstrap.min.js" integrity="sha384-0mSbJDEHialfmuBBQP6A4Qrprq5OVfW37PRR3j5ELqxss1yVqOtnepnHVP9aJ7xS" crossorigin="anonymous"></script>
+</body>
+</html>

@@ -1,5 +1,3 @@
--- HR
-
 -- page 18
 
 ConflictGroup{Love and Courtship}

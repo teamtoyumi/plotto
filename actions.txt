@@ -1,3 +1,7 @@
+-- FORMAT:title
+B Clause: Actions
+
+
 -- FORMAT_LINES:bodylist
 (1) Engaging in a difficult enterprise when promised a reward for high achievement,
 (2) Falling in love at a time when certain obligations forbid love,
